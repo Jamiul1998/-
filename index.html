@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>অনলাইন সেবা কেন্দ্র</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+অনলাইন সেবা কেন্দ্র
+</header>
+
+<div id="login">
+
+<h2>Login</h2>
+
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+<div id="dashboard">
+
+<div class="wallet">
+Wallet Balance: ৳ <span id="balance">0</span>
+<button onclick="addBalance()">Add Balance</button>
+</div>
+
+<h2>সার্ভিস</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>NID Card Copy</h3>
+<p>৳45</p>
+<button onclick="order(45)">অর্ডার</button>
+</div>
+
+<div class="card">
+<h3>Auto Sign Copy</h3>
+<p>৳30</p>
+<button onclick="order(30)">অর্ডার</button>
+</div>
+
+<div class="card">
+<h3>Server Copy</h3>
+<a href="https://wa.me/8801796892655">
+<button class="wa">WhatsApp অর্ডার</button>
+</a>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+bKash: 01785515069  
+WhatsApp: 01796892655
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
